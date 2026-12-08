@@ -1,0 +1,7 @@
+# Browser runtime and model assets
+
+The vendored index.js is the unmodified browser module from @mlc-ai/web-llm 0.2.89. Its SHA-256 is 2655840c7eb90cd8b310a3e3394a91fae30d20012fd8274e9291d688e88325b5. The upstream package includes LICENSE, reproduced here as WEBLLM_LICENSE.txt. The upstream distribution and its embedded attribution notices are retained. [WebLLM](https://github.com/mlc-ai/web-llm) · [npm distribution](https://www.npmjs.com/package/@mlc-ai/web-llm/v/0.2.89)
+
+Live mode fetches Qwen2.5-0.5B-Instruct-q4f32_1-MLC from mlc-ai, revision 8e6ec5f417c7d0e1414703ef619b8a24686e3ab0. Qwen identifies the original instruction model as Apache-2.0. The weights are external to this package. [Converted assets](https://huggingface.co/mlc-ai/Qwen2.5-0.5B-Instruct-q4f32_1-MLC/tree/8e6ec5f417c7d0e1414703ef619b8a24686e3ab0) · [Qwen model license](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE)
+
+The corresponding external WebGPU model library is Qwen2-0.5B-Instruct-q4f32_1_cs1k-webgpu.wasm, SDK ABI v0_2_87/base, binary repository revision 5b7251f3bdce957be2a7bf73a6f6c560d9874df4. Browser asset hosts and their CDN can receive network metadata such as the device IP. Review upstream notices and distribution terms before mirroring their artifacts. [Binary distribution](https://github.com/mlc-ai/binary-mlc-llm-libs/tree/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base)

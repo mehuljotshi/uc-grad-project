@@ -1,0 +1,38 @@
+[
+  {
+    "item_id": "SYN_001",
+    "journey_stage": "subsequent_service_decision",
+    "service_need": "cleaning",
+    "barriers": [
+      "existing_provider_relationship"
+    ],
+    "alternative": "local_professional",
+    "repeat_evidence": "no_repeat_information",
+    "supporting_quote": "The service was good, but I hired our local cleaner for the next job.",
+    "uncertainty_reason": "Customer-level 90-day completion not established"
+  },
+  {
+    "item_id": "SYN_002",
+    "journey_stage": "subsequent_service_decision",
+    "service_need": "reactive_repair",
+    "barriers": [
+      "no_barrier_identified"
+    ],
+    "alternative": "none_mentioned",
+    "repeat_evidence": "explicit_repeat",
+    "supporting_quote": "I completed another AC service booking two months after the first.",
+    "uncertainty_reason": "Completed repeat inside 90 days cannot be verified from public-style text alone"
+  },
+  {
+    "item_id": "SYN_003",
+    "journey_stage": "post_service",
+    "service_need": "reactive_repair",
+    "barriers": [
+      "no_barrier_identified"
+    ],
+    "alternative": "none_mentioned",
+    "repeat_evidence": "no_repeat_information",
+    "supporting_quote": "The booking was completed and everything worked well.",
+    "uncertainty_reason": "Customer-level 90-day completion not established"
+  }
+]
